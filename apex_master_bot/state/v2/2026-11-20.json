@@ -14,5 +14,6 @@
  "prior_close": 715.8699951171875,
  "sigma_pct": 1.7915516357062047,
  "sigma_usd": 12.825180607051898,
- "late": false
+ "late": false,
+ "settled": true
 }
