@@ -16,3 +16,4 @@ day,decision,ticker,vix,vix_source,ibs_SPY,ibs_QQQ,ibs_IWM,reason,late
 2026-11-25,NO_TRADE,,26.360000610351562,Yahoo only (FRED not yet posted),0.7554074228378989,0.41246060781685806,0.7304184568218095,VIX 26.36 >= 20 but no ETF has IBS < 0.1,0
 2026-11-27,NO_DECISION,,,,,,,"VIX: last bar is 2026-11-26, expected 2026-11-25",0
 2026-11-27,NO_DECISION,,,,,,,"VIX: last bar is 2026-11-26, expected 2026-11-25",1
+2026-11-27,NO_DECISION,,,,,,,"VIX: last bar is 2026-11-26, expected 2026-11-25",1
