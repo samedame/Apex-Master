@@ -1,0 +1,15 @@
+{
+ "day": "2026-12-04",
+ "decision": "NO_TRADE",
+ "reason": "VIX 18.46 < 20: calm-market regime, the signal loses money here",
+ "vix": 18.459999084472656,
+ "vix_source": "Yahoo only (FRED not yet posted)",
+ "ibs": {
+  "SPY": 0.7989696397671858,
+  "QQQ": 0.7253111276573113,
+  "IWM": 0.933332716814323
+ },
+ "ticker": null,
+ "prior_session": "2026-12-03",
+ "late": false
+}
