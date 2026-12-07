@@ -22,3 +22,4 @@ day,decision,ticker,vix,vix_source,ibs_SPY,ibs_QQQ,ibs_IWM,reason,late
 2026-12-02,NO_TRADE,,19.260000228881836,Yahoo only (FRED not yet posted),0.8249993268169211,0.9131191006469402,0.7155729460878191,"VIX 19.26 < 20: calm-market regime, the signal loses money here",0
 2026-12-03,NO_TRADE,,18.3799991607666,Yahoo only (FRED not yet posted),0.4617028380634391,0.5592123227163944,0.7326739653731102,"VIX 18.38 < 20: calm-market regime, the signal loses money here",0
 2026-12-04,NO_TRADE,,18.459999084472656,Yahoo only (FRED not yet posted),0.7989696397671858,0.7253111276573113,0.933332716814323,"VIX 18.46 < 20: calm-market regime, the signal loses money here",0
+2026-12-07,NO_TRADE,,21.670000076293945,Yahoo only (FRED not yet posted),0.22887250469499895,0.19797612069231482,0.18332926432291666,VIX 21.67 >= 20 but no ETF has IBS < 0.1,0
