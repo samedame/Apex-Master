@@ -1,0 +1,18 @@
+{
+ "day": "2026-12-15",
+ "decision": "TRADE",
+ "reason": "VIX 24.61 >= 20 and SPY IBS 0.007 < 0.1",
+ "vix": 24.610000610351562,
+ "vix_source": "Yahoo only (FRED not yet posted)",
+ "ibs": {
+  "SPY": 0.0069864153035763795,
+  "QQQ": 0.003257199471160696,
+  "IWM": 0.011633339839013976
+ },
+ "ticker": "SPY",
+ "prior_session": "2026-12-14",
+ "prior_close": 697.4299926757812,
+ "sigma_pct": 1.5502843185747148,
+ "sigma_usd": 10.812147809489419,
+ "late": false
+}
