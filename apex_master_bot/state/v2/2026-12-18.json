@@ -1,0 +1,15 @@
+{
+ "day": "2026-12-18",
+ "decision": "NO_TRADE",
+ "reason": "VIX 20.38 >= 20 but no ETF has IBS < 0.1",
+ "vix": 20.3799991607666,
+ "vix_source": "Yahoo only (FRED not yet posted)",
+ "ibs": {
+  "SPY": 0.9930475972190389,
+  "QQQ": 0.9834203436675554,
+  "IWM": 0.9957288365481174
+ },
+ "ticker": null,
+ "prior_session": "2026-12-17",
+ "late": false
+}
