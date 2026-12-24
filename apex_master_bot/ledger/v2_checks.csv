@@ -38,3 +38,4 @@ day,decision,ticker,vix,vix_source,ibs_SPY,ibs_QQQ,ibs_IWM,reason,late
 2026-12-23,NO_DECISION,,,,,,,"VIX: last bar is 2026-12-21, expected 2026-12-22",0
 2026-12-23,NO_DECISION,,,,,,,"VIX: last bar is 2026-12-21, expected 2026-12-22",1
 2026-12-23,NO_DECISION,,,,,,,"VIX: last bar is 2026-12-21, expected 2026-12-22",1
+2026-12-24,NO_TRADE,,15.680000305175781,Yahoo only (FRED not yet posted),0.9517760599817204,0.9577108809516127,0.9090897626674065,"VIX 15.68 < 20: calm-market regime, the signal loses money here",0
